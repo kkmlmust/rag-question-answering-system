@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Environment
+.env
+
+# Documents
+data/documents/*
+
+# Qdrant storage
+data/qdrant/*
+
+# IDE
+.idea/
+.vscode/
